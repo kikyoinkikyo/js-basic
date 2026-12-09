@@ -1953,8 +1953,7 @@ button:focus-visible {
 }
 /* footer styling end */
 
-/* study modal */
-.modal {
+study modal .modal {
   position: fixed;
   left: 0;
   top: 0;
@@ -1964,6 +1963,8 @@ button:focus-visible {
   z-index: 999;
   overflow-y: auto;
   overscroll-behavior: contain;
+  /* 나중에 제거 */
+  display: none;
 }
 .modal.close {
   display: none;

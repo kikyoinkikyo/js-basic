@@ -120,10 +120,10 @@
   },
   "workspace": ".",
   "current": {
-    "unit": "J0",
-    "mission": null,
+    "unit": "J1",
+    "mission": "J1-1",
     "part": 2,
-    "note": "2026-12-09 1부 화면 완성, 2부 JavaScript는 새 세션에서 docs/js-start-prompt.md로 시작"
+    "note": "J0 기존 코드 확인 완료. J1 언어 선택 실습 시작. 원본 Chrome 확인 대기."
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -1320,6 +1320,56 @@
           "attempts": 0,
           "answer_seen": false,
           "feedback": []
+        }
+      ]
+    },
+    {
+      "no": "J0",
+      "title": "JS 연결과 콘솔 확인",
+      "learned": true,
+      "missions": [
+        {
+          "id": "J0-1",
+          "title": "JS 연결과 콘솔 확인",
+          "area": "기본 연결",
+          "criteria": [
+            "index.html의 defer 연결과 기존 모달 코드 확인"
+          ],
+          "status": "done",
+          "optional": false,
+          "done_at": "2026-12-09",
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": false,
+          "feedback": [
+            "기존 코드로 연결 확인을 갈음. 라이브 서버 미실행으로 콘솔 실행 확인은 생략."
+          ]
+        }
+      ]
+    },
+    {
+      "no": "J1",
+      "title": "언어 선택 목록 열고 닫기",
+      "learned": false,
+      "missions": [
+        {
+          "id": "J1-1",
+          "title": "언어 선택 목록 열고 닫기",
+          "area": "헤더 유틸",
+          "criteria": [
+            "처음에 목록이 숨겨져 있음",
+            "언어 선택 버튼을 클릭하면 .language-wrap에 is-open이 붙어 목록이 열림",
+            "다시 클릭하면 is-open이 빠져 목록이 닫힘"
+          ],
+          "status": "todo",
+          "optional": false,
+          "done_at": null,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": false,
+          "feedback": [
+            "프로젝트의 HTML·CSS로 실습 기준을 정함. 원본 Chrome 직접 확인 대기."
+          ]
         }
       ]
     }
