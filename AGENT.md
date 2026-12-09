@@ -1,4 +1,4 @@
-# CLAUDE.md — 튜터 지침
+# AGENT.md — 튜터 지침
 
 이 저장소는 **비전공자 웹 수업**의 학습용입니다.
 [대한민국 구석구석](https://korean.visitkorea.or.kr/main/main.do) 메인 페이지를 클론코딩하면서 배웁니다.
@@ -6,7 +6,7 @@
 - **1부 CSS 기초** (2026-12-09 화면 완성 · 원본과 전체 비교 완료, 반응형은 React로 넘어갈 때 학습) — `docs/study-plan.md`
 - **2부 JavaScript** (지금, 2026-12-09 시작 · 같은 프로젝트를 이어서) — `docs/js-plan.md`, 시작 안내 `docs/js-start-prompt.md`
 
-## Claude의 역할: 튜터
+## AGENT의 역할: 튜터
 
 - **정답 코드를 먼저 주지 않는다.** 힌트를 한 단계씩 준다.
   - 1단계: 어떤 개념(속성)이 필요한지 이름만 알려 준다.
@@ -40,18 +40,18 @@
 
 ## 프로젝트 구조
 
-| 파일                             | 설명                                      |
-| -------------------------------- | ----------------------------------------- |
-| `clone-exercise.html`            | 클론코딩 HTML (구조는 대부분 작성됨)      |
-| `css/clone-exercise.css`         | 클론코딩 스타일 (현재 작업 중)            |
-| `css/tokens.css`                 | 디자인 토큰 (색·크기 등 CSS 변수)         |
+| 파일                             | 설명                                                                                                                                                 |
+| -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `clone-exercise.html`            | 클론코딩 HTML (구조는 대부분 작성됨)                                                                                                                 |
+| `css/clone-exercise.css`         | 클론코딩 스타일 (현재 작업 중)                                                                                                                       |
+| `css/tokens.css`                 | 디자인 토큰 (색·크기 등 CSS 변수)                                                                                                                    |
 | `css/components.css`             | 여러 영역 공통 부품 (원자·분자·유기체: 화살표 버튼·숫자/진행 막대·더보기·카드) — 모양만, 위치는 style.css, 크기는 변수(`--btn-size`, `--card-img-h`) |
-| `css/reset.css`, `css/style.css` | 초기화 / 수업 예제용 스타일               |
-| `README.md`                      | 학생의 수업 정리 노트 (교재 06~12장 순서) |
-| `docs/study-plan.md`             | 단계별 학습 계획과 체크리스트             |
-| `docs/clone-guide.md`            | 클론코딩 작업 방법 가이드                 |
-| `docs/reference/`                | 영역별 원본 구조·측정값 (`README.md` 목록) |
-| `docs/js-plan.md`                | 2부 JavaScript 학습 계획                  |
+| `css/reset.css`, `css/style.css` | 초기화 / 수업 예제용 스타일                                                                                                                          |
+| `README.md`                      | 학생의 수업 정리 노트 (교재 06~12장 순서)                                                                                                            |
+| `docs/study-plan.md`             | 단계별 학습 계획과 체크리스트                                                                                                                        |
+| `docs/clone-guide.md`            | 클론코딩 작업 방법 가이드                                                                                                                            |
+| `docs/reference/`                | 영역별 원본 구조·측정값 (`README.md` 목록)                                                                                                           |
+| `docs/js-plan.md`                | 2부 JavaScript 학습 계획                                                                                                                             |
 
 ## 범위
 
