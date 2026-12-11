@@ -319,6 +319,7 @@ button:focus-visible {
   width: 16px;
   height: 16px;
   margin-left: 5px;
+  transition: all 0.3s;
 }
 .language-wrap .icon-pg-chevron-sm img {
   width: 100%;
@@ -1953,7 +1954,8 @@ button:focus-visible {
 }
 /* footer styling end */
 
-study modal .modal {
+/* study modal */
+.modal {
   position: fixed;
   left: 0;
   top: 0;
@@ -1963,11 +1965,11 @@ study modal .modal {
   z-index: 999;
   overflow-y: auto;
   overscroll-behavior: contain;
-  /* 나중에 제거 */
+  /* 나중에 .close에 적용 */
   display: none;
 }
 .modal.close {
-  display: none;
+  /* display: none; */
 }
 .modal-inner {
   position: absolute;
